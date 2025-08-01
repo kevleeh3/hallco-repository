@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fdfcf7;
+  color: #3b3b3b;
+}
+header.hero {
+  background-color: #46685b;
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+header.hero a {
+  display: inline-block;
+  background: #fdfcf7;
+  color: #46685b;
+  padding: 10px 20px;
+  text-decoration: none;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+footer {
+  background-color: #46685b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
